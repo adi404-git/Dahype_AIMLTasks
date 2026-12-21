@@ -1,0 +1,10 @@
+# Python virtual environments
+myvenv/
+.venv/
+venv/
+#Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+#python cache files
+__pycache__/
+*.pyc
